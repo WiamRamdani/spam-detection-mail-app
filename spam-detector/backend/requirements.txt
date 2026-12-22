@@ -6,7 +6,7 @@ pymysql
 cryptography
 torch
 # Version recorded in the supplied trained model's config.json:
-transformers==5.0.0
+transformers==5.25.0
 safetensors
 python-jose[cryptography]
 passlib==1.7.4
